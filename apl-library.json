@@ -1,0 +1,20 @@
+{
+  "name": "radish_bdd",
+  "package": "radish_bdd",
+  "version": "1.0.0",
+  "title": "مكتبة radish_bdd — مكتبة radish للغة APL للغة APL",
+  "description": "مكتبة radish للغة APL. كلمات عربية للغة APL تلف حزمة radish.",
+  "entry": "radish_bdd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "radish_bdd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "radish_bdd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-radish_bdd"
+}
